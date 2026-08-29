@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# pytest
+.pytest_cache/
+
+# colcon (in case the package is ever built in-tree)
+install/
+log/

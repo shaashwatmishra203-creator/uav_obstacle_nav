@@ -1,0 +1,29 @@
+/**:
+  ros__parameters:
+    # --- mission ---
+    goal_x: 18.0              # NED north, metres from arming point
+    goal_y: 0.0               # NED east
+    cruise_altitude: 3.0      # metres AGL (published as position z = -3.0)
+    goal_tolerance: 1.5
+
+    # --- vehicle envelope ---
+    robot_radius: 0.30        # x500 half-span across the props
+    safety_margin: 0.45       # buffer we refuse to fly inside
+    v_max: 2.0
+    stop_range: 1.30          # zero speed at/below this forward clearance
+    slow_range: 4.0           # full speed at/above it
+    max_detect_range: 8.0
+
+    # --- loop / smoothing ---
+    control_rate: 20.0
+    yaw_slew_rate: 1.2
+
+    # --- safety ---
+    max_radius: 60.0          # geofence from origin
+    mission_timeout: 240.0
+    scan_timeout: 1.0
+
+    # --- local minimum escape ---
+    stuck_speed: 0.15
+    stuck_time: 6.0
+    escape_time: 2.5
